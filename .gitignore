@@ -1,0 +1,73 @@
+# Dependencies
+node_modules/
+backend/venv/
+backend/.venv/
+__pycache__/
+backend/**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+eggs/
+*.egg-info/
+*.egg
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Database and uploads
+*.db
+*.sqlite
+*.sqlite3
+backend/task_management.db
+backend/venv/
+backend/data/
+backend/uploads/
+
+# Build and dist
+dist/
+frontend/dist/
+*.local
+
+# Logs and debug
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Testing and coverage
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+.nox/
+coverage/
+*.cover
+.hypothesis/
+
+# IDE and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Vite
+frontend/.vite/
+
+# Optional
+*.bak
+*.tmp
+.cache/
