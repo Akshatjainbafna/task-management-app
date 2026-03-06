@@ -272,6 +272,20 @@ task-management-app/
 └── README.md
 ```
 
+Images:
+<img width="1919" height="864" alt="image" src="https://github.com/user-attachments/assets/3b7d060d-d0ee-41b9-b942-493dcb4d8aaf" />
+<img width="1919" height="856" alt="image" src="https://github.com/user-attachments/assets/3edb0102-1e0b-4362-b29b-7385fd4c399c" />
+<img width="1919" height="853" alt="image" src="https://github.com/user-attachments/assets/8bc5e0e3-2d6f-4707-86a3-0b2db3bb212c" />
+<img width="1919" height="867" alt="image" src="https://github.com/user-attachments/assets/06b04227-6873-404c-bdd6-877c82cf2e46" />
+<img width="1919" height="861" alt="image" src="https://github.com/user-attachments/assets/9d2b2ae6-6076-443b-a832-eb658e5f57d4" />
+<img width="1919" height="857" alt="image" src="https://github.com/user-attachments/assets/7d32ddf1-6e90-49f6-a8f7-ced309e78cd2" />
+<img width="1919" height="856" alt="image" src="https://github.com/user-attachments/assets/93bc0556-9c87-4515-a06e-0ed1eb2ec109" />
+<img width="1919" height="862" alt="image" src="https://github.com/user-attachments/assets/dc2e7108-35e2-49bd-a6c4-cb69b81c8473" />
+<img width="1915" height="859" alt="image" src="https://github.com/user-attachments/assets/e066d431-1fb6-4d83-95e3-cb862cf2397d" />
+<img width="1919" height="859" alt="image" src="https://github.com/user-attachments/assets/6b06f6d0-984f-472c-aa00-fb2d0e01fb69" />
+<img width="1919" height="860" alt="image" src="https://github.com/user-attachments/assets/f0ee5e48-34d5-4867-b3d9-196ebd409691" />
+
+
 ---
 
 ## License
